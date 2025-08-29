@@ -1,0 +1,22 @@
+{
+  "name": "e2e",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "dotenv -e .env cypress open",
+    "start:staging": "dotenv -e .staging cypress open",
+    "start:ci": "dotenv -e .env cypress run",
+    "test:run": "dotenv -e .env cypress run --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^13.17.0",
+    "cypress-network-idle": "^1.14.2",
+    "cypress-slow-down": "^1.3.1",
+    "dotenv-cli": "^7.4.4",
+    "typescript": "^4.7.4"
+  }
+}

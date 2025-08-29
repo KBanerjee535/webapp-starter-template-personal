@@ -1,0 +1,12 @@
+## Role
+- Create Role [Done]
+- Edit Role [Done]
+- List and Filter Role [Done]
+- Delete Role [Done]
+- Assign Role to a user 
+- Unassign Role to a user 
+- After assign Verify that role assigned after login 
+- After unassign verify that role assigned after login 
+- Super Admin Privilege Assertion 
+- Workspace Admin Privilege Assertion 
+- User Privilege Assertion 
